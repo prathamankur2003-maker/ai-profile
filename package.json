@@ -1,0 +1,35 @@
+{
+  "name": "ai-profile",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "ingest": "ts-node scripts/ingest.ts"
+  },
+  "dependencies": {
+    "gray-matter": "^4.0.3",
+    "next": "14.2.14",
+    "openai": "^4.55.4",
+    "pg": "^8.16.3",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remark": "^15.0.1",
+    "remark-parse": "^11.0.0",
+    "strip-markdown": "^6.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.10",
+    "@types/pg": "^8.15.5",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "dotenv": "^17.2.1",
+    "eslint": "^8.57.0",
+    "eslint-config-next": "14.2.14",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.20.4",
+    "typescript": "^5.9.2"
+  }
+}
