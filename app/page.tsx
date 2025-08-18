@@ -14,7 +14,6 @@ export default function Home() {
     "What are your top 3 projects?",
     "What did you build for M&S?",
     "What tech do you use day to day?",
-    "What roles are you targeting?",
   ];
 
   useEffect(() => {
@@ -262,7 +261,7 @@ export default function Home() {
                   <textarea
                     ref={textRef}
                     className="input"
-                    placeholder="Ask about my work… (Shift+Enter for newline)"
+                    placeholder="Ask about my work… "
                     value={input}
                     onChange={(e) => setInput(e.target.value)}
                     onKeyDown={(e) => {
